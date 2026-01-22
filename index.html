@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สภานักเรียน</title>
+
+<style>
+    body {
+        font-family: "Sarabun", Arial, sans-serif;
+        margin: 0;
+        background: #f2f6ff;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #42a5f5, #66bb6a);
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.2em;
+    }
+
+    nav {
+        background: white;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 12px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #1e88e5;
+        font-weight: bold;
+    }
+
+    section {
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+        color: #1e88e5;
+        margin-top: 0;
+    }
+
+    .members {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 15px;
+    }
+
+    .card {
+        background: #e3f2fd;
+        padding: 15px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    footer {
+        background: #1e88e5;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>พรรคเพื่อน้องพี่พร้อมพัฒนา</h1>
+    <p>โรงเรียนเซนต์โยเซฟเกาะสมุย</p>
+</header>
+
+<nav>
+    <a href="#about">เกี่ยวกับพวกเรา</a>
+    <a href="#members">คณะกรรมการ</a>
+    <a href="#news">ข่าวสาร</a>
+    <a href="#contact">ติดต่อพวกเรา</a>
+</nav>
+
+<section id="about">
+    <h2>เกี่ยวกับสภานักเรียน</h2>
+    <p>
+        พรรคเราพร้อมที่จะพัฒนาให้ดีขึ้นไม่สัญญาแต่จะลงมือทำให้ดู
+        
+        
+    </p>
+</section>
+
+<section id="members">
+    <h2>คณะกรรมการสภานักเรียน</h2>
+    <div class="members">
+        <div class="card">ประธาน<br>ด.ญ.ธนัชชา แก้วกระจก</div>
+        <div class="card">รองประธาน<br>ด.ช./ด.ญ. ________</div>
+        <div class="card">เลขานุการ<br>ด.ช./ด.ญ. ________</div>
+       
+    </div>
+</section>
+
+<section id="news">
+    <h2>ข่าวประชาสัมพันธ์</h2>
+    <ul>
+        <li>📌 การเลือกตั้งสภานักเรียน ประจำปีการศึกษา 2568</li>
+        <li>📌 นโยบายเพื่อน้องๆ</li>
+        <li>📌 กิจกรรมจิตอาสา</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>ติดต่อสภานักเรียน</h2>
+    <p>📸 instagram: sjk_pakphueanong</p>
+    <p>📘 Facebook: </p>
+</section>
+
+<footer>
+    <p>© pakphueanong</p>
+</footer>
+
+</body>
+</html>
